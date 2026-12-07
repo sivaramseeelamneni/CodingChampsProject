@@ -1,0 +1,31 @@
+[project]
+name = "medicine-reminder"
+version = "1.0.0"
+requires-python = ">=3.12"
+authors = [
+    { name = "Sivaram Seelamneni", email = "sivaramseelamneni915@gmail.com" }
+]
+dependencies = [
+    "flet",
+    "flet-notifications"
+]
+description = "A multilingual medicine reminder app with local SQLite storage and scheduled Android notifications."
+
+[dependency-groups]
+dev = [
+    "flet-cli",
+    "flet-desktop",
+    "flet-web"
+]
+
+[tool.flet.metadata]
+title = "Medicine Reminder"
+
+[tool.flet]
+org = "dev.flet"
+company = "Sivaram Seelamneni"
+copyright = "Copyright (C) 2026 by Sivaram Seelamneni"
+product = "Medicine Reminder"
+
+[tool.flet.app]
+path = "src"
